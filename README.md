@@ -15,6 +15,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [S3 reads of in-progress multipart uploads](items/06-s3-multipart-in-progress-reads.md) — Read an uploaded part before the complete object exists.
 - [Aurora DSQL foreign keys](items/07-aurora-dsql-foreign-keys.md) — Enforce relational integrity in Aurora DSQL.
 - [Amplify Postgres extensions and RPC](items/08-amplify-postgres-extensions-and-rpc.md) — Use pgvector, PostGIS, and SQL functions through the Data API.
+- [Amazon Athena powered by DuckDB](items/29-athena-duckdb.md) — Preview: run serverless DuckDB analytics over data in Amazon S3.
 
 ## Auth and payments
 
@@ -33,6 +34,9 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Amplify Bedrock integration](items/18-amplify-bedrock-integration.md) — Call Bedrock models from server-side Amplify code.
 - [Strands Stash](items/26-strands-stash.md) — Keep agent notes and large tool results in a filesystem workspace.
 - [Amazon Bedrock Gateway and smart routing](items/27-bedrock-gateway-smart-routing.md) — Gated preview: govern model access and test per-request model selection.
+- [Claude Managed Agents for Amazon Bedrock](items/28-claude-managed-agents-bedrock.md) — Preview: run stateful Claude agents with tools in an environment you control.
+- [AgentCore agent and fleet cost visibility](items/30-agentcore-cost-visibility.md) — Preview: inspect estimated agent spend from a single trace to a fleet.
+- [AgentCore Policy third-party guardrails](items/31-agentcore-third-party-guardrails.md) — Apply partner security detections through AgentCore Policy.
 
 ## Realtime and tooling
 
