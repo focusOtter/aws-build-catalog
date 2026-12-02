@@ -15,7 +15,6 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [S3 reads of in-progress multipart uploads](items/06-s3-multipart-in-progress-reads.md) — Read an uploaded part before the complete object exists.
 - [Aurora DSQL foreign keys](items/07-aurora-dsql-foreign-keys.md) — Enforce relational integrity in Aurora DSQL.
 - [Amplify Postgres extensions and RPC](items/08-amplify-postgres-extensions-and-rpc.md) — Use pgvector, PostGIS, and SQL functions through the Data API.
-- [Amazon Athena powered by DuckDB](items/29-athena-duckdb.md) — Preview: run serverless DuckDB analytics over data in Amazon S3.
 
 ## Auth and payments
 
