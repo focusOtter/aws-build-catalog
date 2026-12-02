@@ -32,6 +32,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Strands Factory](items/17-strands-factory.md) — Study an AgentCore-hosted software engineering reference architecture.
 - [Amplify Bedrock integration](items/18-amplify-bedrock-integration.md) — Call Bedrock models from server-side Amplify code.
 - [Strands Stash](items/26-strands-stash.md) — Keep agent notes and large tool results in a filesystem workspace.
+- [Amazon Bedrock Gateway and smart routing](items/27-bedrock-gateway-smart-routing.md) — Gated preview: govern model access and test per-request model selection.
 
 ## Realtime and tooling
 
