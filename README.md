@@ -1,2 +1,49 @@
-# aws-build-catalog
-AWS services and launches worth building with for fullstack serverless apps, with notes, gotchas and sources.
+# AWS build catalog
+
+AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless backend managed in AWS CDK. Product notes link to official sources; proposed builds are not tested implementations.
+
+## Compute and hosting
+
+- [Lambda Web Functions](items/01-lambda-web-functions.md) — Run a standard Next.js or Express HTTP server on Lambda.
+- [Lambda 30-minute timeout](items/02-lambda-30-minute-timeout.md) — Give a Lambda Event Function invocation up to 30 minutes.
+- [Amplify Gen 3](items/03-amplify-gen-3.md) — Host Next.js with optional PostgreSQL 17, auth, and a Data API.
+- [Amplify Gen 3 extensibility](items/04-amplify-gen-3-extensibility.md) — Connect external services and deploy workers alongside Amplify.
+- [Amplify Gen 3 pricing vs. Neon](items/05-amplify-gen-3-pricing-vs-neon.md) — Compare full-stack bills, not just the database line item.
+
+## Data and storage
+
+- [S3 reads of in-progress multipart uploads](items/06-s3-multipart-in-progress-reads.md) — Read an uploaded part before the complete object exists.
+- [Aurora DSQL foreign keys](items/07-aurora-dsql-foreign-keys.md) — Enforce relational integrity in Aurora DSQL.
+- [Amplify Postgres extensions and RPC](items/08-amplify-postgres-extensions-and-rpc.md) — Use pgvector, PostGIS, and SQL functions through the Data API.
+
+## Auth and payments
+
+- [Cognito token exchange](items/09-cognito-token-exchange.md) — Delegate scoped access while preserving user and actor identity.
+- [Auth0 with Amplify Gen 3](items/10-auth0-with-amplify-gen-3.md) — Evaluate Auth0 as an upstream OIDC provider.
+- [AgentCore payments](items/11-agentcore-payments.md) — Add Stripe-backed, buyer-approved checkout to agent chat.
+
+## AI and agents
+
+- [Amazon Ergo](items/12-amazon-ergo.md) — Evaluate Amazon’s open-weight model on Bedrock.
+- [Strands harness](items/13-strands-harness.md) — Start with an assembled agent and built-in context management.
+- [Strands in Rust](items/14-strands-in-rust.md) — Benchmark the developer preview against your Lambda latency budget.
+- [Strands Box](items/15-strands-box.md) — Evaluate sandbox controls for agent execution.
+- [Strands Evals harness optimization](items/16-strands-evals-harness-optimization.md) — Tune an agent against task quality and token budgets.
+- [Strands Factory](items/17-strands-factory.md) — Study an AgentCore-hosted software engineering reference architecture.
+- [Amplify Bedrock integration](items/18-amplify-bedrock-integration.md) — Call Bedrock models from server-side Amplify code.
+
+## Realtime and tooling
+
+- [AppSync Events with Amplify Gen 3](items/19-appsync-events-with-amplify-gen-3.md) — Untested: connect Amplify to a separately managed Event API.
+- [AWS Emulator](items/20-aws-emulator.md) — Test supported AWS API calls locally before deploying.
+
+## Build ideas
+
+- [Volleyball highlights pipeline](items/21-volleyball-highlights-pipeline.md) — Prototype highlight detection while match footage uploads.
+- [Five S3 multipart use cases](items/22-five-s3-multipart-use-cases.md) — Identify workflows that benefit from early access to file bytes.
+- [Rust vs. TypeScript Strands agent on Lambda](items/23-rust-vs-typescript-strands-on-lambda.md) — Measure startup, total latency, memory, and task quality.
+- [Amplify Gen 3 app with a CDK AppSync Events stack](items/24-amplify-gen-3-cdk-appsync-events-demo.md) — Prove one end-to-end publish–subscribe round trip.
+
+## Watching
+
+- [CDK Blocks](items/25-cdk-blocks.md) — Watch for a small pilot now that AWS documents CDK Blocks.
