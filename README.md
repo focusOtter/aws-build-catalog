@@ -16,6 +16,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Aurora DSQL foreign keys](items/07-aurora-dsql-foreign-keys.md) — Enforce relational integrity in Aurora DSQL.
 - [Amplify Postgres extensions and RPC](items/08-amplify-postgres-extensions-and-rpc.md) — Use pgvector, PostGIS, and SQL functions through the Data API.
 - [Aurora PostgreSQL database branching](items/32-aurora-postgresql-database-branching.md) — Preview: test migrations on an isolated database branch per pull request.
+- [Amazon Aurora data groups](items/33-aurora-data-groups.md) — Preview: encrypt, restore, or move a tenant’s databases as a unit on shared Aurora PostgreSQL.
 
 ## Auth and payments
 
