@@ -20,6 +20,7 @@ Keep Next.js preview deployments on Vercel or Amplify and the parent Aurora clus
 
 - [AWS Builder Center introduction](https://builder.aws.com/content/3MISi36HkFzQjTRWcLL8kPvDAOf/introducing-database-branching-for-amazon-aurora-postgresql)
 - [AWS launch announcement](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)
+- [Watch: Aurora database branching demo (AWS Developers)](https://www.youtube.com/watch?v=HxUZeO0eTnk)
 - [Aurora user guide: how database branches work](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-how-it-works.html)
 - [Aurora user guide: branch lifecycle and CI/CD](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-getting-started.html)
 - [Branch availability, limits, and quotas](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching-limitations.html)
