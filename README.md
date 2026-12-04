@@ -21,7 +21,6 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 ## Auth and payments
 
 - [Cognito token exchange](items/09-cognito-token-exchange.md) — Delegate scoped access while preserving user and actor identity.
-- [Auth0 with Amplify Gen 3](items/10-auth0-with-amplify-gen-3.md) — Evaluate Auth0 as an upstream OIDC provider.
 - [AgentCore payments](items/11-agentcore-payments.md) — Add Stripe-backed, buyer-approved checkout to agent chat.
 
 ## AI and agents
