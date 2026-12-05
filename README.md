@@ -22,6 +22,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 
 - [Cognito token exchange](items/09-cognito-token-exchange.md) — Delegate scoped access while preserving user and actor identity.
 - [AgentCore payments](items/11-agentcore-payments.md) — Add Stripe-backed, buyer-approved checkout to agent chat.
+- [AWS IAM agent and workload identity](items/34-iam-agent-and-workload-identity.md) — Preview: give each AI agent or workload a unique SPIFFE identity for AWS and external calls.
 
 ## AI and agents
 
