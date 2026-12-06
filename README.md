@@ -38,6 +38,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Claude Managed Agents for Amazon Bedrock](items/28-claude-managed-agents-bedrock.md) — Preview: run stateful Claude agents with tools in an environment you control.
 - [AgentCore agent and fleet cost visibility](items/30-agentcore-cost-visibility.md) — Preview: inspect estimated agent spend from a single trace to a fleet.
 - [AgentCore Policy third-party guardrails](items/31-agentcore-third-party-guardrails.md) — Apply partner security detections through AgentCore Policy.
+- [GLM 5.4 on Amazon Bedrock](items/35-glm-5-4-on-bedrock.md) — Evaluate Z.AI’s 1M-context Loop Transformer coding and reasoning model on Bedrock.
 
 ## Realtime and tooling
 
