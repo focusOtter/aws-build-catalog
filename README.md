@@ -23,6 +23,8 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Cognito token exchange](items/09-cognito-token-exchange.md) — Delegate scoped access while preserving user and actor identity.
 - [AgentCore payments](items/11-agentcore-payments.md) — Add Stripe-backed, buyer-approved checkout to agent chat.
 - [AWS IAM agent and workload identity](items/34-iam-agent-and-workload-identity.md) — Preview: give each AI agent or workload a unique SPIFFE identity for AWS and external calls.
+- [Unify multi-service authentication for AI agents with AgentCore Gateway](items/38-agentcore-gateway-multi-service-auth.md) — Route 3LO OAuth, 2LO client credentials, and IAM targets behind one MCP endpoint.
+- [Verifying mobile app integrity at the API layer using AWS serverless](items/39-mobile-app-integrity-api-gateway.md) — Pair platform attestation with a Lambda authorizer and AWS WAF Mobile SDK.
 
 ## AI and agents
 
@@ -39,6 +41,8 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [AgentCore agent and fleet cost visibility](items/30-agentcore-cost-visibility.md) — Preview: inspect estimated agent spend from a single trace to a fleet.
 - [AgentCore Policy third-party guardrails](items/31-agentcore-third-party-guardrails.md) — Apply partner security detections through AgentCore Policy.
 - [GLM 5.4 on Amazon Bedrock](items/35-glm-5-4-on-bedrock.md) — Evaluate Z.AI’s 1M-context Loop Transformer coding and reasoning model on Bedrock.
+- [Web Search on Amazon Bedrock for OpenAI GPT models](items/36-bedrock-web-search-openai-gpt.md) — Add AWS-hosted web grounding with citations on bedrock-runtime.
+- [Cross-agent semantic memory with Amazon Bedrock AgentCore](items/37-agentcore-cross-agent-semantic-memory.md) — Share extracted facts and preferences across specialized agents via namespaces.
 
 ## Realtime and tooling
 
