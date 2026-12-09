@@ -43,6 +43,8 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [GLM 5.4 on Amazon Bedrock](items/35-glm-5-4-on-bedrock.md) — Evaluate Z.AI’s 1M-context Loop Transformer coding and reasoning model on Bedrock.
 - [Web Search on Amazon Bedrock for OpenAI GPT models](items/36-bedrock-web-search-openai-gpt.md) — Add AWS-hosted web grounding with citations on bedrock-runtime.
 - [Cross-agent semantic memory with Amazon Bedrock AgentCore](items/37-agentcore-cross-agent-semantic-memory.md) — Share extracted facts and preferences across specialized agents via namespaces.
+- [Strands Box on Amazon Bedrock AgentCore Runtime](items/40-strands-box-on-agentcore-runtime.md) — Deploy agents with layered Firecracker microVM, Dogwood policy, Gateway credential injection, and private VPC isolation.
+- [Amazon Transcribe synchronous API (TranscribeAudio)](items/41-amazon-transcribe-synchronous-api.md) — Transcribe recorded audio up to 1 hour in a single synchronous request.
 
 ## Realtime and tooling
 
