@@ -51,6 +51,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [AppSync Events with Amplify Gen 3](items/19-appsync-events-with-amplify-gen-3.md) — Untested: connect Amplify to a separately managed Event API.
 - [AWS Emulator](items/20-aws-emulator.md) — Test supported AWS API calls locally before deploying.
 - [CDK Blocks](items/25-cdk-blocks.md) — Add typed backend capabilities to CDK, or host Next.js in the same stack.
+- [AWS managed proactive controls in CloudFormation and CDK](items/42-cloudformation-cdk-proactive-controls.md) — Block destructive CDK/CloudFormation changes to in-use resources before deployment.
 
 ## Build ideas
 
