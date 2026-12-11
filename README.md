@@ -45,6 +45,9 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Cross-agent semantic memory with Amazon Bedrock AgentCore](items/37-agentcore-cross-agent-semantic-memory.md) — Share extracted facts and preferences across specialized agents via namespaces.
 - [Strands Box on Amazon Bedrock AgentCore Runtime](items/40-strands-box-on-agentcore-runtime.md) — Deploy agents with layered Firecracker microVM, Dogwood policy, Gateway credential injection, and private VPC isolation.
 - [Amazon Transcribe synchronous API (TranscribeAudio)](items/41-amazon-transcribe-synchronous-api.md) — Transcribe recorded audio up to 1 hour in a single synchronous request.
+- [Amazon SES Autonomous Replies](items/43-amazon-ses-autonomous-replies.md) — Turn outbound and inbound SES emails into two-way AI conversations backed by AgentCore or Lambda.
+- [Conversational voice agents on WebRTC with Amazon IVS](items/45-conversational-voice-agents-webrtc-amazon-ivs.md) — Connect browser/mobile WebRTC audio to Nova 2.5 Sonic using the IVS Linux broadcast SDK.
+- [Amazon NeptuneMemory](items/46-amazon-neptunememory.md) — Open-source MCP server for shared, graph-based persistent agent memory on Neptune Analytics.
 
 ## Realtime and tooling
 
@@ -52,6 +55,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [AWS Emulator](items/20-aws-emulator.md) — Test supported AWS API calls locally before deploying.
 - [CDK Blocks](items/25-cdk-blocks.md) — Add typed backend capabilities to CDK, or host Next.js in the same stack.
 - [AWS managed proactive controls in CloudFormation and CDK](items/42-cloudformation-cdk-proactive-controls.md) — Block destructive CDK/CloudFormation changes to in-use resources before deployment.
+- [Security Architect Agent for AWS (SA3) MCP server](items/44-security-architect-agent-for-aws-mcp.md) — Assess your AWS Organization against AWS SRA and generate prioritized remediation plans from your IDE.
 
 ## Build ideas
 
