@@ -17,6 +17,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Amplify Postgres extensions and RPC](items/08-amplify-postgres-extensions-and-rpc.md) — Use pgvector, PostGIS, and SQL functions through the Data API.
 - [Aurora PostgreSQL database branching](items/32-aurora-postgresql-database-branching.md) — Preview: test migrations on an isolated database branch per pull request.
 - [Amazon Aurora data groups](items/33-aurora-data-groups.md) — Preview: encrypt, restore, or move a tenant’s databases as a unit on shared Aurora PostgreSQL.
+- [Aurora DSQL CloudFormation support for CDC streams](items/48-aurora-dsql-cloudformation-cdc-streams.md) — Manage Aurora DSQL-to-Kinesis CDC streams as code with AWS::DSQL::Stream.
 
 ## Auth and payments
 
@@ -48,6 +49,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Amazon SES Autonomous Replies](items/43-amazon-ses-autonomous-replies.md) — Turn outbound and inbound SES emails into two-way AI conversations backed by AgentCore or Lambda.
 - [Conversational voice agents on WebRTC with Amazon IVS](items/45-conversational-voice-agents-webrtc-amazon-ivs.md) — Connect browser/mobile WebRTC audio to Nova 2.5 Sonic using the IVS Linux broadcast SDK.
 - [Amazon NeptuneMemory](items/46-amazon-neptunememory.md) — Open-source MCP server for shared, graph-based persistent agent memory on Neptune Analytics.
+- [OpenAI GPT-6.3 Astra on Amazon Bedrock](items/47-openai-gpt-6-3-astra-on-bedrock.md) — Flagship OpenAI model on Bedrock for complex coding, visual design, and multi-revision work.
 
 ## Realtime and tooling
 
