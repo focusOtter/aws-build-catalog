@@ -18,6 +18,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Aurora PostgreSQL database branching](items/32-aurora-postgresql-database-branching.md) — Preview: test migrations on an isolated database branch per pull request.
 - [Amazon Aurora data groups](items/33-aurora-data-groups.md) — Preview: encrypt, restore, or move a tenant’s databases as a unit on shared Aurora PostgreSQL.
 - [Aurora DSQL CloudFormation support for CDC streams](items/48-aurora-dsql-cloudformation-cdc-streams.md) — Manage Aurora DSQL-to-Kinesis CDC streams as code with AWS::DSQL::Stream.
+- [DynamoDB global tables with MRSC conversion for tables with data](items/49-dynamodb-mrsc-convert-tables-data.md) — Convert an existing single-Region table without a migration or traffic cutover.
 
 ## Auth and payments
 
@@ -26,6 +27,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [AWS IAM agent and workload identity](items/34-iam-agent-and-workload-identity.md) — Preview: give each AI agent or workload a unique SPIFFE identity for AWS and external calls.
 - [Unify multi-service authentication for AI agents with AgentCore Gateway](items/38-agentcore-gateway-multi-service-auth.md) — Route 3LO OAuth, 2LO client credentials, and IAM targets behind one MCP endpoint.
 - [Verifying mobile app integrity at the API layer using AWS serverless](items/39-mobile-app-integrity-api-gateway.md) — Pair platform attestation with a Lambda authorizer and AWS WAF Mobile SDK.
+- [Cognito Identity SDK for JavaScript v10](items/50-cognito-js-sdk-v10.md) — Add Cognito sign-in and secure server sessions without the AWS SDK or Amplify framework.
 
 ## AI and agents
 
