@@ -52,6 +52,8 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Conversational voice agents on WebRTC with Amazon IVS](items/45-conversational-voice-agents-webrtc-amazon-ivs.md) — Connect browser/mobile WebRTC audio to Nova 2.5 Sonic using the IVS Linux broadcast SDK.
 - [Amazon NeptuneMemory](items/46-amazon-neptunememory.md) — Open-source MCP server for shared, graph-based persistent agent memory on Neptune Analytics.
 - [OpenAI GPT-6.3 Astra on Amazon Bedrock](items/47-openai-gpt-6-3-astra-on-bedrock.md) — Flagship OpenAI model on Bedrock for complex coding, visual design, and multi-revision work.
+- [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](items/51-agentcore-human-in-the-loop-multi-agent-workflows.md) — Coordinate long-running agent tasks with DynamoDB and require human approval for irreversible actions.
+- [Answer customer email with Amazon SES and Amazon Bedrock AgentCore](items/52-amazon-ses-agentcore-customer-email.md) — Answer inbound support emails in-thread and hand off sensitive cases to a person.
 
 ## Realtime and tooling
 
