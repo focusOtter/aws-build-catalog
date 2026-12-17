@@ -12,6 +12,8 @@
 
 For Strands Agents hosted on Amazon Bedrock AgentCore Runtime or exposed through AgentCore Gateway behind a Next.js frontend, this gives each agent its own attested identity instead of shared roles or stored third-party secrets. Existing AWS SDK code keeps working through the default credential provider chain, resource-based policies and RCPs can scope access to a single agent, and CloudTrail traces each API call back to that agent.
 
+In AWS's [Trust in Depth architecture](53-aws-greenlight.md), IAM for agents tells you which agent acted, while policies drafted and checked with Greenlight can constrain what actions it takes.
+
 ## Gotchas
 
 - **Supported runtimes in preview:** Amazon EKS, Amazon Bedrock AgentCore Runtime, and Amazon Bedrock AgentCore Gateway only. AWS Lambda is not listed in the preview announcement, so this applies to AgentCore-hosted or EKS-hosted agents rather than Lambda-hosted functions.

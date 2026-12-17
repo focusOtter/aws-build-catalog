@@ -19,6 +19,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Amazon Aurora data groups](items/33-aurora-data-groups.md) — Preview: encrypt, restore, or move a tenant’s databases as a unit on shared Aurora PostgreSQL.
 - [Aurora DSQL CloudFormation support for CDC streams](items/48-aurora-dsql-cloudformation-cdc-streams.md) — Manage Aurora DSQL-to-Kinesis CDC streams as code with AWS::DSQL::Stream.
 - [DynamoDB global tables with MRSC conversion for tables with data](items/49-dynamodb-mrsc-convert-tables-data.md) — Convert an existing single-Region table without a migration or traffic cutover.
+- [Amazon Aurora DSQL savepoints](items/54-aurora-dsql-savepoints.md) — Roll back part of a PostgreSQL transaction and continue without restarting it.
 
 ## Auth and payments
 
@@ -54,6 +55,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [OpenAI GPT-6.3 Astra on Amazon Bedrock](items/47-openai-gpt-6-3-astra-on-bedrock.md) — Flagship OpenAI model on Bedrock for complex coding, visual design, and multi-revision work.
 - [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](items/51-agentcore-human-in-the-loop-multi-agent-workflows.md) — Coordinate long-running agent tasks with DynamoDB and require human approval for irreversible actions.
 - [Answer customer email with Amazon SES and Amazon Bedrock AgentCore](items/52-amazon-ses-agentcore-customer-email.md) — Answer inbound support emails in-thread and hand off sensitive cases to a person.
+- [AWS Greenlight and Trust in Depth for AI agents](items/53-aws-greenlight.md) — Preview: draft and verify agent tool-use policies, then enforce them outside the agent.
 
 ## Realtime and tooling
 
