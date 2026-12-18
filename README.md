@@ -54,6 +54,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [OpenAI GPT-6.3 Astra on Amazon Bedrock](items/47-openai-gpt-6-3-astra-on-bedrock.md) — Flagship OpenAI model on Bedrock for complex coding, visual design, and multi-revision work.
 - [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](items/51-agentcore-human-in-the-loop-multi-agent-workflows.md) — Coordinate long-running agent tasks with DynamoDB and require human approval for irreversible actions.
 - [Answer customer email with Amazon SES and Amazon Bedrock AgentCore](items/52-amazon-ses-agentcore-customer-email.md) — Answer inbound support emails in-thread and hand off sensitive cases to a person.
+- [Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore](items/53-agentcore-data-residency-compliant-assistant.md) — Answer database questions while every processing step stays in one AWS Region.
 
 ## Realtime and tooling
 
