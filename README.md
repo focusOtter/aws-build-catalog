@@ -20,6 +20,8 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Aurora DSQL CloudFormation support for CDC streams](items/48-aurora-dsql-cloudformation-cdc-streams.md) — Manage Aurora DSQL-to-Kinesis CDC streams as code with AWS::DSQL::Stream.
 - [DynamoDB global tables with MRSC conversion for tables with data](items/49-dynamodb-mrsc-convert-tables-data.md) — Convert an existing single-Region table without a migration or traffic cutover.
 - [Amazon Aurora DSQL savepoints](items/55-aurora-dsql-savepoints.md) — Roll back part of a PostgreSQL transaction and continue without restarting it.
+- [Amazon Aurora DSQL three-active multi-Region cluster peering](items/56-aurora-dsql-three-active-multi-region-clusters.md) — Serve strongly consistent reads and writes from endpoints in three peer Regions.
+- [Amazon Aurora DSQL PostgreSQL triggers](items/57-aurora-dsql-postgresql-triggers.md) — Run PL/pgSQL audit, validation, and derived-data logic inside the database.
 
 ## Auth and payments
 
