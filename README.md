@@ -59,6 +59,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [Answer customer email with Amazon SES and Amazon Bedrock AgentCore](items/52-amazon-ses-agentcore-customer-email.md) — Answer inbound support emails in-thread and hand off sensitive cases to a person.
 - [Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore](items/53-agentcore-data-residency-compliant-assistant.md) — Answer database questions while every processing step stays in one AWS Region.
 - [AWS Greenlight and Trust in Depth for AI agents](items/54-aws-greenlight.md) — Preview: draft and verify agent tool-use policies, then enforce them outside the agent.
+- [Claude Sonnet 5.6 and Claude Opus 5.6 on Amazon Bedrock](items/58-claude-sonnet-opus-5-6-on-bedrock.md) — Use Sonnet for routine work and evaluate Opus for complex tasks.
 
 ## Realtime and tooling
 
@@ -67,6 +68,7 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [CDK Blocks](items/25-cdk-blocks.md) — Add typed backend capabilities to CDK, or host Next.js in the same stack.
 - [AWS managed proactive controls in CloudFormation and CDK](items/42-cloudformation-cdk-proactive-controls.md) — Block destructive CDK/CloudFormation changes to in-use resources before deployment.
 - [Security Architect Agent for AWS (SA3) MCP server](items/44-security-architect-agent-for-aws-mcp.md) — Assess your AWS Organization against AWS SRA and generate prioritized remediation plans from your IDE.
+- [Amazon SQS 100 message attributes](items/59-amazon-sqs-100-message-attributes.md) — Attach up to 100 structured metadata fields to each standard or FIFO queue message.
 
 ## Build ideas
 
