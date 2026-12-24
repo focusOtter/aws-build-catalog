@@ -62,6 +62,8 @@ AWS services and build ideas for Next.js on Vercel or Amplify, with a serverless
 - [AWS Greenlight and Trust in Depth for AI agents](items/54-aws-greenlight.md) — Preview: draft and verify agent tool-use policies, then enforce them outside the agent.
 - [Claude Sonnet 5.6 and Claude Opus 5.6 on Amazon Bedrock](items/58-claude-sonnet-opus-5-6-on-bedrock.md) — Use Sonnet for routine work and evaluate Opus for complex tasks.
 - [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](items/62-bedrock-agentcore-self-correcting-text-to-sql.md) — Retry failed queries with Strands on AgentCore Runtime and use a semantic cache for repeat questions.
+- [Roll out third-party guardrails for AI agents in Amazon Bedrock AgentCore](items/63-agentcore-third-party-guardrails-walkthrough.md) — Reuse a provider profile and review policy decisions in log-only mode before enforcing them.
+- [Claude Fable 5.2 and Mythos 5.2 on Amazon Bedrock with EU cross-Region inference](items/64-claude-fable-mythos-5-2-bedrock-eu.md) — Use EU inference profiles to keep model processing in EU AWS Regions.
 
 ## Realtime and tooling
 
